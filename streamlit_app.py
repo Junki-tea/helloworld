@@ -11,7 +11,7 @@ st.write('Hello, *World!* :sunglasses:')
 
 #例2
 
-st.write(1234)
+st.write(1234567)
 
 #例3
 
@@ -32,4 +32,5 @@ df2 = pd.DataFrame(
      columns=['a', 'b', 'c'])
 c = alt.Chart(df2).mark_circle().encode(
      x='a', y='b', size='c', color='c', tooltip=['a', 'b', 'c'])
+
 st.write(c)
